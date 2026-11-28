@@ -1,0 +1,52 @@
+# Pone el punto del banner en verde de 23:00 a 07:00 (hora de Madrid) y en gris el resto del día.
+# El banner generado se publica en la rama "estado" (no en main), para que estas
+# actualizaciones no ensucien el historial, la lista de contributors ni tu gráfica de contribuciones.
+name: Estado del turno
+
+on:
+  schedule:
+    - cron: '5,35 * * * *'   # cada media hora; GitHub puede retrasarlo unos minutos
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - assets/banner.svg
+      - .github/workflows/estado.yml
+
+permissions:
+  contents: write
+
+concurrency: estado
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generar banner según la hora
+        run: |
+          HORA=$(TZ=Europe/Madrid date +%-H)
+          if [ "$HORA" -ge 23 ] || [ "$HORA" -lt 7 ]; then
+            COLOR='#5be49b'; TEXTO='en turno ahora'; PULSO='1;.3;1'
+          else
+            COLOR='#6b7280'; TEXTO='fuera de turno'; PULSO='1;1;1'
+          fi
+          echo "Hora en Madrid: $HORA → $TEXTO"
+          mkdir -p salida
+          sed -e "s/{{COLOR}}/$COLOR/g" -e "s/{{TEXTO}}/$TEXTO/g" -e "s/{{PULSO}}/$PULSO/g" \
+            assets/banner.svg > salida/banner.svg
+
+      - name: Publicar en la rama estado (solo si ha cambiado)
+        run: |
+          if git fetch -q --depth=1 origin estado:refs/remotes/origin/estado 2>/dev/null \
+             && git show origin/estado:banner.svg | cmp -s - salida/banner.svg; then
+            echo "Sin cambios"; exit 0
+          fi
+          cd salida
+          git init -q -b estado
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add banner.svg
+          git commit -q -m "Actualiza estado del turno"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" estado
