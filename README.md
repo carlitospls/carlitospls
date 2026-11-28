@@ -11,11 +11,25 @@ A la vez estoy terminando 2º de **Desarrollo de Aplicaciones Web** en el IES Al
 ## Con qué trabajo
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,spring,mysql,mongodb,maven&theme=dark" alt="Java, Python, Spring, MySQL, MongoDB, Maven" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=html,css,sass,bootstrap,js,react,angular&theme=dark" alt="HTML, CSS, Sass, Bootstrap, JavaScript, React, Angular" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=git,idea,vscode,figma,linux&theme=dark" alt="Git, IntelliJ, VS Code, Figma, Linux" />
+  <img alt="Java" height="50" width="50" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Java.svg" />
+  <img alt="Python" height="50" width="50" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Python.svg" />
+  <img alt="Spring Boot" height="50" width="50" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Spring%20Boot.svg" />
+  <img alt="MySQL" height="50" width="50" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/MySQL.svg" />
+  <img alt="MongoDB" height="50" width="50" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/MongoDB.svg" />
+  <br />
+  <img alt="HTML" height="50" width="50" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/HTML.svg" />
+  <img alt="CSS" height="50" width="50" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/CSS.svg" />
+  <img alt="Sass" height="50" width="50" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Sass.svg" />
+  <img alt="Bootstrap" height="50" width="50" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Bootstrap.svg" />
+  <img alt="Javascript" height="50" width="50" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Javascript.svg" />
+  <img alt="React" height="50" width="50" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/React.svg" />
+  <img alt="Angular" height="50" width="50" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Angular.svg" />
+  <br />
+  <img alt="GIT" height="50" width="50" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/GIT.svg" />
+  <img alt="Github" height="50" width="50" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Github.svg" />
+  <img alt="VSCode" height="50" width="50" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/VSCode.svg" />
+  <img alt="Figma" height="50" width="50" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Figma.svg" />
+  <img alt="Linux" height="50" width="50" src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Linux.svg" />
 </p>
 
 ## Proyectos
