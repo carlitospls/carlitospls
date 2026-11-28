@@ -28,13 +28,13 @@ jobs:
         run: |
           HORA=$(TZ=Europe/Madrid date +%-H)
           if [ "$HORA" -ge 23 ] || [ "$HORA" -lt 7 ]; then
-            COLOR='#5be49b'; TEXTO='en turno ahora'; PULSO='1;.3;1'
+            COLOR='#5be49b'; PULSO='1;.4;1'; ANILLO=1; ESTADO='en turno'
           else
-            COLOR='#6b7280'; TEXTO='fuera de turno'; PULSO='1;1;1'
+            COLOR='#6b7280'; PULSO='1;1;1'; ANILLO=0; ESTADO='fuera de turno'
           fi
-          echo "Hora en Madrid: $HORA → $TEXTO"
+          echo "Hora en Madrid: $HORA → $ESTADO"
           mkdir -p salida
-          sed -e "s/{{COLOR}}/$COLOR/g" -e "s/{{TEXTO}}/$TEXTO/g" -e "s/{{PULSO}}/$PULSO/g" \
+          sed -e "s/{{COLOR}}/$COLOR/g" -e "s/{{ANILLO}}/$ANILLO/g" -e "s/{{PULSO}}/$PULSO/g" \
             assets/banner.svg > salida/banner.svg
 
       - name: Publicar en la rama estado (solo si ha cambiado)
