@@ -2,8 +2,6 @@
   <img src="https://raw.githubusercontent.com/carlitospls/carlitospls/estado/banner.svg" width="100%" alt="Carlos Jaén · turno de noche" />
 </p>
 
-> Me paso las noches aprobando, programando y vigilando cambios en infraestructura ajena.
-
 ## Sobre mí
 
 Trabajo de noche en **Infortec Consultores** como especialista en gestión de cambios y eventos. Mi día a día es coordinar qué se toca en la infraestructura, cuándo se toca y qué hacemos si algo falla. Empecé con ITIL en **Minsait (Indra)**, en un proyecto para la Administración.
