@@ -22,8 +22,10 @@ A la vez estoy terminando 2º de **Desarrollo de Aplicaciones Web** en el IES Al
 
 ## Proyectos
 
-- [**ComponentesPc**](https://github.com/carlitospls/ComponentesPc): una tienda de componentes de PC que diseñé primero en Figma y luego maqueté con HTML, SCSS, Bootstrap y JavaScript. Tiene cesta lateral, diseño responsive, formulario de registro validado y modo oscuro.
-- [**videoclub**](https://github.com/carlitospls/videoclub): una web de videoclub con Spring Boot y Thymeleaf, siguiendo el patrón MVC.
+<p align="center">
+  <a href="https://github.com/carlitospls/ComponentesPc"><img src="assets/proyecto-componentespc.svg" width="49%" alt="ComponentesPc: tienda de componentes de PC con HTML, SCSS, Bootstrap y JavaScript" /></a>
+  <a href="https://github.com/carlitospls/videoclub"><img src="assets/proyecto-videoclub.svg" width="49%" alt="videoclub: web de videoclub con Spring Boot, Thymeleaf y Maven" /></a>
+</p>
 
 ## Fuera del código
 
