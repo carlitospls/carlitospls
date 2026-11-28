@@ -9,7 +9,7 @@
     <clipPath id="marco"><rect width="1200" height="320"/></clipPath>
     <clipPath id="typing">
       <rect x="70" y="232" height="40" width="0">
-        <animate attributeName="width" values="0;0;500;500;0" keyTimes="0;0.08;0.55;0.92;1" dur="9s" repeatCount="indefinite" calcMode="linear"/>
+        <animate attributeName="width" values="0;0;460;460;0" keyTimes="0;0.08;0.55;0.92;1" dur="9s" repeatCount="indefinite" calcMode="linear"/>
       </rect>
     </clipPath>
     <style>
@@ -212,13 +212,13 @@
   <!-- texto -->
   <text x="96" y="78" class="mono txt" stroke-width="5" font-size="16" fill="#8fe3a8" letter-spacing="2">CHG0000001 · EN CURSO</text>
   <text x="66" y="150" class="sans txt" stroke-width="8" font-size="64" font-weight="700" fill="#ffffff">Carlos Jaén</text>
-  <text x="70" y="192" class="sans txt" stroke-width="6" font-size="22" fill="#c9e8d3">Gestión de cambios ITIL de noche · Desarrollo web el resto del tiempo</text>
+  <text x="70" y="192" class="sans txt" stroke-width="6" font-size="22" fill="#c9e8d3">Gestión de cambios de noche · Desarrollo el resto del tiempo</text>
 
-  <text x="70" y="258" class="mono txt" stroke-width="6" font-size="18" fill="#5be49b">carlos@turno-noche:~$</text>
-  <g clip-path="url(#typing)" transform="translate(222,0)">
-    <text x="70" y="258" class="mono txt" stroke-width="6" font-size="18" fill="#e6ffe9">git commit -m "operaciones IT → desarrollo web"</text>
+  <text x="70" y="258" class="mono txt" stroke-width="6" font-size="18" fill="#5be49b">carlos@noche:~$</text>
+  <g clip-path="url(#typing)" transform="translate(174,0)">
+    <text x="70" y="258" class="mono txt" stroke-width="6" font-size="18" fill="#e6ffe9">git commit -m "operaciones IT → desarrollo"</text>
   </g>
-  <rect class="cursor" x="70" y="243" width="10" height="20" fill="#e6ffe9" transform="translate(222,0)">
-    <animate attributeName="x" values="70;70;545;545;70" keyTimes="0;0.08;0.55;0.92;1" dur="9s" repeatCount="indefinite"/>
+  <rect class="cursor" x="70" y="243" width="10" height="20" fill="#e6ffe9" transform="translate(174,0)">
+    <animate attributeName="x" values="70;70;526;526;70" keyTimes="0;0.08;0.55;0.92;1" dur="9s" repeatCount="indefinite"/>
   </rect>
 </svg>

@@ -11,7 +11,7 @@ A la vez estoy terminando 2º de **Desarrollo de Aplicaciones Web** en el IES Al
 ## Con qué trabajo
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,mongodb,maven&theme=dark" alt="Java, Spring, MySQL, MongoDB, Maven" />
+  <img src="https://skillicons.dev/icons?i=java,python,spring,mysql,mongodb,maven&theme=dark" alt="Java, Python, Spring, MySQL, MongoDB, Maven" />
   &nbsp;
   <img src="https://skillicons.dev/icons?i=html,css,sass,bootstrap,js,react,angular&theme=dark" alt="HTML, CSS, Sass, Bootstrap, JavaScript, React, Angular" />
   &nbsp;
