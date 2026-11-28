@@ -6,7 +6,7 @@
 
 Trabajo de noche en **Infortec Consultores** como especialista en gestión de cambios y eventos. Mi día a día es coordinar qué se toca en la infraestructura, cuándo se toca y qué hacemos si algo falla. Empecé con ITIL en **Minsait (Indra)**, en un proyecto para la Administración.
 
-A la vez estoy terminando 2º de **Desarrollo de Aplicaciones Web** en el IES Alonso de Avellaneda, después del grado medio de Sistemas Microinformáticos y Redes. Ahora mismo ando con Java, Spring Boot, Mongo, React y Angular.
+A la vez estoy terminando 2º de **Desarrollo de Aplicaciones Web** en el IES Alonso de Avellaneda, después del grado medio de Sistemas Microinformáticos y Redes. Ahora mismo ando con Java, Spring Boot, Mongo, React y Angular. También estoy aprendiendo Python.
 
 ## Con qué trabajo
 
