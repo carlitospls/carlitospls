@@ -23,8 +23,12 @@ A la vez estoy terminando 2º de **Desarrollo de Aplicaciones Web** en el IES Al
 ## Proyectos
 
 <p align="center">
-  <a href="https://github.com/carlitospls/ComponentesPc"><img src="assets/proyecto-componentespc.svg" width="49%" alt="ComponentesPc: tienda de componentes de PC con HTML, SCSS, Bootstrap y JavaScript" /></a>
-  <a href="https://github.com/carlitospls/videoclub"><img src="assets/proyecto-videoclub.svg" width="49%" alt="videoclub: web de videoclub con Spring Boot, Thymeleaf y Maven" /></a>
+  <a href="https://github.com/carlitospls?tab=repositories"><img src="assets/proyectos.svg" width="600" alt="Carrusel de proyectos: ComponentesPc, videoclub y CompraSencillaDeBillete" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/carlitospls/ComponentesPc">ComponentesPc</a> ·
+  <a href="https://github.com/carlitospls/videoclub">videoclub</a> ·
+  <a href="https://github.com/carlitospls/CompraSencillaDeBillete">CompraSencillaDeBillete</a> <sub>(en desarrollo)</sub>
 </p>
 
 ## Fuera del código
