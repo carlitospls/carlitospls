@@ -3,7 +3,6 @@
 </p>
 
 > Me paso las noches aprobando, programando y vigilando cambios en infraestructura ajena.
-> 
 
 ## Sobre mí
 
@@ -11,13 +10,12 @@ Trabajo de noche en **Infortec Consultores** como especialista en gestión de ca
 
 A la vez estoy terminando 2º de **Desarrollo de Aplicaciones Web** en el IES Alonso de Avellaneda, después del grado medio de Sistemas Microinformáticos y Redes. Ahora mismo ando con Java, Spring Boot, Mongo, React y Angular.
 
-
 ## Con qué trabajo
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,maven&theme=dark" alt="Java, Spring, MySQL, Maven" />
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,mongodb,maven&theme=dark" alt="Java, Spring, MySQL, MongoDB, Maven" />
   &nbsp;
-  <img src="https://skillicons.dev/icons?i=html,css,sass,bootstrap,js,react&theme=dark" alt="HTML, CSS, Sass, Bootstrap, JavaScript, React" />
+  <img src="https://skillicons.dev/icons?i=html,css,sass,bootstrap,js,react,angular&theme=dark" alt="HTML, CSS, Sass, Bootstrap, JavaScript, React, Angular" />
   &nbsp;
   <img src="https://skillicons.dev/icons?i=git,idea,vscode,figma,linux&theme=dark" alt="Git, IntelliJ, VS Code, Figma, Linux" />
 </p>
