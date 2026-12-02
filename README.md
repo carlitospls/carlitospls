@@ -2,6 +2,12 @@
   <img src="https://raw.githubusercontent.com/carlitospls/carlitospls/estado/banner.svg" width="100%" alt="Carlos Jaén · turno de noche" />
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/carlos-francisco-ja%C3%A9n-palacios-794130180/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:jobscarlosjaen@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Madrid-Espa%C3%B1a-1f2a5c?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=555555" alt="Madrid, España" />
+</p>
+
 ## Sobre mí
 
 Trabajo de noche en **Infortec Consultores** como especialista en gestión de cambios y eventos. Mi día a día es coordinar qué se toca en la infraestructura, cuándo se toca y qué hacemos si algo falla. Empecé con ITIL en **Minsait (Indra)**, en un proyecto para la Administración.
