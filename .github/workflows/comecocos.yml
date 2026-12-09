@@ -1,0 +1,40 @@
+# Genera cada día el comecocos que recorre la gráfica de contribuciones.
+# Las imágenes se publican en la rama "output" (no en main), así no ensucian el historial
+# ni la lista de contributors.
+name: Comecocos de contribuciones
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/comecocos.yml
+
+permissions:
+  contents: write
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Crear carpeta de salida
+        run: mkdir -p dist
+
+      - name: Generar el comecocos
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+        env:
+          NODE_OPTIONS: '--max-old-space-size=8192'
+
+      - name: Publicar en la rama output
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

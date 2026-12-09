@@ -17,11 +17,32 @@ A la vez estoy terminando 2º de **Desarrollo de Aplicaciones Web** en el IES Al
 ## Con qué trabajo
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,spring,mysql,mongodb,maven&theme=dark" alt="Java, Python, Spring, MySQL, MongoDB, Maven" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=html,css,sass,bootstrap,js,react,angular&theme=dark" alt="HTML, CSS, Sass, Bootstrap, JavaScript, React, Angular" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=git,idea,vscode,figma,linux&theme=dark" alt="Git, IntelliJ, VS Code, Figma, Linux" />
+<b>Lenguajes</b><br />
+<img src="https://skillicons.dev/icons?theme=dark&i=java,python,js,ts" alt="Java, Python, JavaScript, TypeScript" />
+<br />
+<b>Backend y bases de datos</b><br />
+<img src="https://skillicons.dev/icons?theme=dark&i=spring,nodejs,prisma,maven,mysql,postgres,mongodb" alt="Spring, Node.js, Prisma, Maven, MySQL, PostgreSQL, MongoDB" />
+<br />
+<b>Frontend</b><br />
+<img src="https://skillicons.dev/icons?theme=dark&i=html,css,sass,bootstrap,react,nextjs,angular" alt="HTML, CSS, Sass, Bootstrap, React, Next.js, Angular" />
+<br />
+<b>Herramientas y cloud</b><br />
+<img src="https://skillicons.dev/icons?theme=dark&i=git,github,idea,vscode,figma,linux,vercel,aws" alt="Git, GitHub, IntelliJ, VS Code, Figma, Linux, Vercel, AWS" />
+<br />
+<b>IA en mi día a día</b><br />
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+<img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
+<img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white" alt="Codex" />
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+<img src="https://img.shields.io/badge/NotebookLM-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="NotebookLM" />
+</p>
+
+## Formación e idiomas
+
+<p>
+<img src="https://img.shields.io/badge/CFGS-Desarrollo%20de%20Aplicaciones%20Web%20%C2%B7%20en%20curso-22e06b?style=for-the-badge&labelColor=0b1a10" alt="CFGS Desarrollo de Aplicaciones Web, en curso" /><br />
+<img src="https://img.shields.io/badge/CFGM-Sistemas%20Microinform%C3%A1ticos%20y%20Redes-22e06b?style=for-the-badge&labelColor=0b1a10" alt="CFGM Sistemas Microinformáticos y Redes" /><br />
+<img src="https://img.shields.io/badge/Ingl%C3%A9s-B2-22e06b?style=for-the-badge&labelColor=0b1a10" alt="Inglés B2" />
 </p>
 
 ## Proyectos
@@ -33,6 +54,16 @@ A la vez estoy terminando 2º de **Desarrollo de Aplicaciones Web** en el IES Al
   <a href="https://github.com/carlitospls/ComponentesPc">ComponentesPc</a> ·
   <a href="https://github.com/carlitospls/videoclub">videoclub</a> ·
   <a href="https://github.com/carlitospls/CompraSencillaDeBillete">CompraSencillaDeBillete</a> <sub>(en desarrollo)</sub>
+</p>
+
+## Mi actividad
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/carlitospls/carlitospls/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/carlitospls/carlitospls/output/pacman-contribution-graph.svg" />
+    <img alt="Comecocos recorriendo mi gráfica de contribuciones" src="https://raw.githubusercontent.com/carlitospls/carlitospls/output/pacman-contribution-graph-dark.svg" />
+  </picture>
 </p>
 
 ## Fuera del código
